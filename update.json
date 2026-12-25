@@ -1,0 +1,29 @@
+{
+  "versionName": "1.0.1",
+  "versionCode": 101,
+  "minSupportedVersion": "1.0",
+  "minSupportedVersionCode": 100,
+  "title": "Beatzo 1.0.1",
+  "description": "GitHub Releases automatic updates, Settings progressive top blur, and stability fixes.",
+  "releaseDate": "December 18, 2026",
+  "releaseUrl": "https://github.com/sofiyanpathan-0/Beatzo/releases/tag/v1.0.1",
+  "apkUrl": "https://github.com/sofiyanpathan-0/Beatzo/releases/download/v1.0.1/Beatzo-v1.0.1.apk",
+  "sha256": "8adc7db3e86c2ec70eb76b14663f0d73df56dc77919b517c60fde3f61a7f8f6b",
+  "forceUpdate": false,
+  "features": [
+    "GitHub Releases automatic update checker on startup",
+    "Settings -> System Update screen with installed/latest version, release notes, and Update Now",
+    "Verified APK download checking HTTPS GitHub host, SHA-256 digest, package name, versionCode, and signing certificate",
+    "Apple Music-style scroll-activated progressive top blur overlay in Settings"
+  ],
+  "bugFixes": [
+    "Fixed full-screen edge-to-edge scrolling in Settings without upper white clipping",
+    "Fixed nested Haze z-index filtering for Settings top blur",
+    "Handled offline/network update check failures gracefully without fake banners"
+  ],
+  "improvements": [
+    "Updated Update Available dialog with release date, Update Now, and Later actions",
+    "Reusable release workflow: only update update.json and publish a GitHub Release for future versions"
+  ],
+  "notes": "### What's New in Beatzo 1.0.1\n- GitHub Releases automatic update checker & verified in-app installer\n- Settings System Update page with live status and categorized release notes\n- Full-screen Settings scroll with Apple Music-style progressive top blur"
+}
